@@ -25,7 +25,13 @@ As a Claude Code plugin, which adds the MCP tools and a skill describing the wor
 /plugin install rbxship --marketplace kingbaldwin11/rbxship
 ```
 
-You also need [Rojo](https://rojo.space) (or your own build command) and, for `check`, [luau-lsp](https://github.com/JohnnyMorganz/luau-lsp). rbxship looks for them on PATH, in rokit/aftman/foreman folders, or in `tools_dir`.
+On a fresh machine, cloud agent or CI runner, one line installs Rojo, Lune, luau-lsp, the Roblox types and rbxship:
+
+```
+curl -fsSL https://raw.githubusercontent.com/kingbaldwin11/rbxship/main/scripts/setup-tools.sh | sh
+```
+
+Otherwise you need [Rojo](https://rojo.space) (or your own build command) and, for `check`, [luau-lsp](https://github.com/JohnnyMorganz/luau-lsp). rbxship looks for them on PATH, in rokit/aftman/foreman folders, or in `tools_dir`.
 
 ## Set up a project
 

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rbxship"
+version = "0.1.0"
+description = "Build, test and publish Roblox places from the command line, no Studio: Open Cloud saves, real-engine e2e tests, asset uploads, and an MCP server for agents."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["roblox", "open-cloud", "rojo", "luau", "mcp", "ci"]
+
+[project.scripts]
+rbxship = "rbxship.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/kingbaldwin11/rbxship"
+
+[tool.setuptools]
+packages = ["rbxship"]
+
+[tool.setuptools.package-data]
+rbxship = ["templates/*"]

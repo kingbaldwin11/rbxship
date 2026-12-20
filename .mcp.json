@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rbxship": {
+      "command": "python3",
+      "args": ["-m", "rbxship", "mcp"],
+      "env": { "PYTHONPATH": "${CLAUDE_PLUGIN_ROOT}" }
+    }
+  }
+}

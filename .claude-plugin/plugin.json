@@ -1,0 +1,9 @@
+{
+  "name": "rbxship",
+  "version": "0.1.0",
+  "description": "Build, test and publish Roblox places without Studio: Open Cloud saves, real-engine e2e tests, asset uploads. MCP tools plus a skill for the workflow.",
+  "author": { "name": "kingbaldwin11" },
+  "license": "MIT",
+  "repository": "https://github.com/kingbaldwin11/rbxship",
+  "keywords": ["roblox", "open-cloud", "rojo", "luau", "e2e"]
+}

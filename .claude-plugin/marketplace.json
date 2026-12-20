@@ -1,0 +1,5 @@
+{
+  "name": "rbxship",
+  "owner": { "name": "kingbaldwin11" },
+  "plugins": [{ "name": "rbxship", "source": "./", "description": "Build, test and publish Roblox places without Studio." }]
+}
